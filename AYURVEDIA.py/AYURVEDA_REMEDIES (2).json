@@ -1,0 +1,232 @@
+{
+  "diseases": [
+    {
+      "name": "Indigestion",
+       "symptoms": [
+        "Bloating",
+        "Gas",
+        "Stomach heaviness"
+      ],
+      "causes": [
+        "Irregular meals",
+        "Excess Kapha"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Use Trikatu (dry ginger, black pepper, long pepper) before meals."
+        },
+        {
+          "type": "Diet",
+          "description": "Avoid dairy and fried food; eat warm, light meals."
+        }
+      ]
+    },
+    {
+      "name": "Constipation",
+      "symptoms": [
+        "Difficulty passing stool",
+        "Infrequent bowel movements",
+        "Abdominal discomfort"
+      ],
+      "causes": [
+        "Low fiber diet",
+        "Lack of exercise",
+        "Excess Vata"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Take Triphala powder before bedtime."
+        },
+        {
+          "type": "Diet",
+          "description": "Increase intake of fiber-rich foods and water."
+        }
+      ]
+    },
+    {
+      "name": "Headache",
+      "symptoms": [
+        "Pain in head",
+        "Pressure around eyes",
+        "Sensitivity to light"
+      ],
+      "causes": [
+        "Stress",
+        "Dehydration",
+        "Sinus issues"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Use Shirodhara with medicated oils or apply a cold compress."
+        },
+        {
+          "type": "Diet",
+          "description": "Avoid cold and stale foods; maintain hydration."
+        }
+      ]
+    },
+    {
+      "name": "Acidity",
+      "symptoms": [
+        "Burning sensation",
+        "Stomach discomfort",
+        "Regurgitation"
+      ],
+      "causes": [
+        "Overeating",
+        "Spicy foods",
+        "Vata imbalance"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Drink Amla (Indian gooseberry) juice with warm water."
+        },
+        {
+          "type": "Diet",
+          "description": "Avoid acidic and spicy foods; opt for a bland diet."
+        }
+      ]
+    },
+    {
+      "name": "Insomnia",
+      "symptoms": [
+        "Difficulty sleeping",
+        "Restless mind",
+        "Daytime fatigue"
+      ],
+      "causes": [
+        "Stress",
+        "Excess Vata",
+        "Irregular sleep patterns"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Consume warm milk with a pinch of nutmeg before bedtime."
+        },
+        {
+          "type": "Diet",
+          "description": "Have light, early dinners and avoid stimulants in the evening."
+        }
+      ]
+    },
+    {
+      "name": "Joint Pain",
+      "symptoms": [
+        "Swelling around joints",
+        "Stiffness",
+        "Discomfort"
+      ],
+      "causes": [
+        "Inflammation",
+        "Vata imbalance",
+        "Aging"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Regularly perform Abhyanga (medicated oil massage) using anti-inflammatory oils."
+        },
+        {
+          "type": "Diet",
+          "description": "Incorporate turmeric, ginger, and anti-inflammatory foods."
+        }
+      ]
+    },
+    {
+      "name": "Fatigue",
+      "symptoms": [
+        "Lack of energy",
+        "Tiredness",
+        "General weakness"
+      ],
+      "causes": [
+        "Overwork",
+        "Poor diet",
+        "Imbalance in doshas"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Take Ashwagandha supplements to boost energy and reduce stress."
+        },
+        {
+          "type": "Diet",
+          "description": "Include fresh fruits, nuts, and a balanced meal plan with whole grains."
+        }
+      ]
+    },
+    {
+      "name": "Skin Rash",
+      "symptoms": [
+        "Redness",
+        "Itching",
+        "Inflammation"
+      ],
+      "causes": [
+        "Allergic reactions",
+        "Excess Pitta",
+        "Infections"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Apply Neem paste on the affected area to soothe irritation."
+        },
+        {
+          "type": "Diet",
+          "description": "Avoid spicy and oily foods; consume cooling foods like cucumber and aloe vera."
+        }
+      ]
+    },
+    {
+      "name": "Cold and Cough",
+      "symptoms": [
+        "Runny nose",
+        "Cough",
+        "Sore throat"
+      ],
+      "causes": [
+        "Kapha imbalance",
+        "Viral infection"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Drink Tulsi and ginger tea to relieve congestion."
+        },
+        {
+          "type": "Diet",
+          "description": "Consume warm liquids and easily digestible foods like broth."
+        }
+      ]
+    },
+    {
+      "name": "Anxiety",
+      "symptoms": [
+        "Nervousness",
+        "Restlessness",
+        "Irritability"
+      ],
+      "causes": [
+        "Mental stress",
+        "Imbalance in doshas",
+        "Lifestyle factors"
+      ],
+      "remedies": [
+        {
+          "type": "Herbal",
+          "description": "Use Brahmi and Ashwagandha to help calm the mind."
+        },
+        {
+          "type": "Diet",
+          "description": "Incorporate warm, nourishing foods and avoid stimulants such as caffeine."
+        }
+      ]
+    }
+  ]
+}
